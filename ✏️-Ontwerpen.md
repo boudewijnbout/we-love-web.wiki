@@ -44,3 +44,20 @@ Detailpagina waarop desbetreffende info van een artikel word getoond die een geb
 
 <img width="200" alt="image" src="https://user-images.githubusercontent.com/45170095/228257845-3ba72c91-5f3b-41e1-b168-243ac2826027.png">
 
+### Overzichtspagina - Versie 1
+
+Deze versie is een prototype, nadat ik heb gekozen om een getekende schets van eerder uit te gaan werken tot het daadwerkelijke prototype en later ook applicatie. Dit prototype bied twee grote artikelen. Het artikel links is een random artikel dat tussen alle artikelen word opgehaald. Het artikel rechts naast de titel is het meest recente gepubliceerde artikel. Onder dit artikel staan ook alle andere gepubliceerde artikelen.
+
+<hr>
+
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/45170095/228259092-3c85ddac-8278-4b6b-b597-6e739724c3ff.png">
+
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/45170095/228259193-6c1fd3f9-8ade-4b8b-b048-67ee0c21a929.png">
+
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/45170095/228259311-073275eb-4879-4a5c-a8eb-6c7f70dfbe06.png">
+
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/45170095/228259378-bfb8480e-efea-4ee3-a8d9-5f39a9c76866.png">
+
+### Overzichtspagina - Versie 2
+
+
