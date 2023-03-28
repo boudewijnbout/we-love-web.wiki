@@ -15,3 +15,17 @@ To do
 <img width="700" alt="image" src="https://user-images.githubusercontent.com/45170095/228291372-814f97b3-262c-48af-9074-9d4d2966c3fa.png">
 
 **Resultaat performance**
+
+Op het eerste oog lijken mijn lighthouse scores goed te zijn en dat zijn ze ook, maar er zijn nog verbeteringen die simpel op te lossen zijn op het gebied van performance.
+
+<hr>
+
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/45170095/228291896-a8569903-c6c1-4ed2-9d33-51636af87dfb.png">
+
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/45170095/228293207-b33b6885-85e8-4774-bfc8-1cfa48bff0e2.png">
+
+**Resultaat toegankelijkheid**
+
+Op de detailpagina is mijn toegankelijkheids score niet onwijs goed. Dit komt voor het grootste gedeelte door de designkeuzes die ik heb genomen tijdens het onwerpen en bouwen van de detailpagina. In een latere iteratie zouden beide problemen die lighthouse aangeeft opgelost kunnen worden, maar de lighthouse score zegt natuurlijk niet alles over mijn applicatie op het gebied van toegankelijkheid.
+
+
