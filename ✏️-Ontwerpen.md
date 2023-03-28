@@ -34,5 +34,13 @@ Overzichtspagina waarop alle artikelen worden getoond. Het meest recente artikel
 
 Detailpagina waarop desbetreffende info van een artikel word getoond die een gebruiker heeft geselecteerd op de overzichtspagina. Op deze detailpagina is links groot de foto te zien van het gekozen artikel en rechts informatie, zoals: titel, naam van de auteur, korte introductie en de publicdatiedatum. Onder de foto komt alle tekst van het artikel te staan.
 
+## 💻 Digitale schetsen
 
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/45170095/228257449-daf46f0d-d9dd-4279-909b-b015a7c964f1.png">
+
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/45170095/228257653-6a5d322a-c33e-4f00-94f1-01c9dd7d164e.png">
+
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/45170095/228257773-f47efe35-ddcb-440c-9a33-c3542c2c8cd2.png">
+
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/45170095/228257845-3ba72c91-5f3b-41e1-b168-243ac2826027.png">
 
