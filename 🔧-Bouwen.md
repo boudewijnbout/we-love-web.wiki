@@ -52,3 +52,33 @@ export default function regularArticle({
 	);
 }
 ```
+
+Hierna kon ik het component op deze wijze op de overzichtspagina gebruiken:
+
+```js
+<section className={styles.section}>
+	{articlesData.articles.map((article) => (
+		<RegularArticle
+		key={article.id}
+		title={article.title}
+		slug={article.slug}
+		image={article.image.url}
+		readTime={article.readTime}
+		authorImage={article.author.image.url}
+		authorName={article.author.name}
+	        />
+	))}
+</section>
+```
+
+## 🗒️ Detailpagina
+
+Na de overzichtspagina begon ik met het bouwen van de detailpagina, waarop alle content van een specifiek artikel getoond zouden worden. Ik begon hiermee door een nieuwe `route` aan te maken in NextJS. Hierna maakte ik een dynamische link naar de detailpagina als een gebruiker een specifiek artikel selecteerd. 
+
+Zie hieronder een voorbeeld van zo'n dynamische link op een artikel:
+
+```js
+<Link href={`article/${slug}`} className={styles.a}>
+```
+
+Nadat ik de dynamische link werkend had was het bouwen van de detailpagina hetzelfde als de overzichtspagina. Ik maakte gebruik van veel componenten en al deze componenten samen werden gebruikt op de detailpagina.
