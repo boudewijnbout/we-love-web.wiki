@@ -82,11 +82,25 @@ In deze versie van de detailpagina is de foto nog iets groter gemaakt en is de t
 
 ### Detailpagina - Versie 3
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/45170095/228261093-d18d80e7-d1b7-453c-a51d-c2454a5bcdad.png">
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/45170095/228261565-4523ff83-4537-45b3-8552-122ebc0d60dd.png">
 
 In deze versie is niet veel veranderd, alleen de tekst is gecentreerd ten opzichte van de foto om zo de tekst leesbaarder te maken en kortere zinnen te maken.
 
 <hr>
+
+### Detailpagina - Versie 4
+
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/45170095/228261808-093700cc-7b57-427d-8a00-d7ca304ae8d7.png">
+
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/45170095/228262387-3ccc2dca-db72-4c18-8b62-0d1b64eee707.png">
+
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/45170095/228262537-88e3de6b-7a49-41cf-a484-f5e35083b785.png">
+
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/45170095/228262682-9d8a872d-11a1-41a7-b551-0fe14f67663a.png">
+
+In deze versie is de afbeelding iets kleiner gemaakt en zijn de "andere artikelen" verplaatst naar onder de afbeelding. In de rechterkolom is een widget toegevoegd die extra informatie over het artikel bevat. Hieronder is alle tekst te vinden die bij het desbetreffende hoort.
+
+
 
 
 
