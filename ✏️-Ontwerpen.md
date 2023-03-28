@@ -1,6 +1,6 @@
 ## ✍🏼 Analoge schetsen
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/45170095/228246457-399d59b2-6841-45b8-a463-2ef8e0232338.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/45170095/228246457-399d59b2-6841-45b8-a463-2ef8e0232338.png">
 
 ### Versie 1
 
@@ -8,7 +8,7 @@ Overzichtsspagina waarop het nieuwste artikel groot word getoond. Rechts daarvan
 
 <hr>
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/45170095/228247443-50552338-958e-443a-81b9-14510b197d40.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/45170095/228247443-50552338-958e-443a-81b9-14510b197d40.png">
 
 ### Versie 2
 
