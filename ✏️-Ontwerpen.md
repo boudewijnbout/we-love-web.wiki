@@ -60,4 +60,36 @@ Deze versie is een prototype, nadat ik heb gekozen om een getekende schets van e
 
 ### Overzichtspagina - Versie 2
 
+In deze versie is ten opzichte van de vorige versie niet veel veranderd. Het enige verschil is dat in deze versie de titel van het gepubliceerde artikel is geplaatst op de afbeelding. In de vorige versie was de titel van het gepubliceerde artikel niet zichtbaar.
+
+<hr>
+
+### Detailpagina - Versie 1
+
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/45170095/228260134-cafe7020-9ba6-450d-a1c8-d357fa2316ea.png">
+
+Detailpagina die een gebruiker te zien krijgt als hij een artikel op de overzichtspagina heeft geselecteerd. In deze versie is de afbeelding de grote aandachtstrekker. Hieronder staat de tekst van het artikel. Rechts is een kolom gemaakt waar extra informatie van het desbetreffende artikel getoond kan worden.
+
+<hr>
+
+### Detailpagina - Versie 2
+
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/45170095/228260645-7905ba1c-d8f4-48a4-a027-2cb679543cce.png">
+
+In deze versie van de detailpagina is de foto nog iets groter gemaakt en is de tekst van het artikel verdeeld in twee kolommen voor betere leesbaarheid. Ook is in de rechterkolom een lijst van andere artikelen toegevoegd die een gebruiker zou kunnen lezen.
+
+<hr>
+
+### Detailpagina - Versie 3
+
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/45170095/228261093-d18d80e7-d1b7-453c-a51d-c2454a5bcdad.png">
+
+In deze versie is niet veel veranderd, alleen de tekst is gecentreerd ten opzichte van de foto om zo de tekst leesbaarder te maken en kortere zinnen te maken.
+
+<hr>
+
+
+
+
+
 
