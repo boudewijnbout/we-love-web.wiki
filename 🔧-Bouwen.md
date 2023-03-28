@@ -83,10 +83,10 @@ Zie hieronder een voorbeeld van zo'n dynamische link op een artikel:
 
 Nadat ik de dynamische link werkend had was het bouwen van de detailpagina hetzelfde als de overzichtspagina. Ik maakte gebruik van veel componenten en al deze componenten samen werden gebruikt op de detailpagina. Toen ik de detailpagina had afgemaakt vond ik het leuk om nog een paar kleine animaties toe te voegen aan de overzichts- en detailpagina. Dit deed ik door gebruik te maken van een library genaamd `framer-motion`. Framer-motion maakt het voor mij snel en makkelijk om gave interacties en animaties te maken. 
 
-Zie hieronder een aantal code voorbeelden van framer-motion:
+Zie hieronder code voorbeeld van framer-motion:
 
 ```js
-<motion.article initial={{y: 15 }} animate={{ y: 0}} transition={{ delay: 0.1 }} className={styles.otherArticle}>
+<motion.article initial={{ y: 15 }} animate={{ y: 0}} transition={{ delay: 0.1 }} className={styles.otherArticle}>
 
   {/* Article thumbnail image */}
   <picture className={styles.otherArticleThumbnail}>
