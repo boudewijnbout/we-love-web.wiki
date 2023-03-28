@@ -40,7 +40,7 @@ Detailpagina waarop desbetreffende info van een artikel word getoond die een geb
 
 <img width="700" alt="image" src="https://user-images.githubusercontent.com/45170095/228257653-6a5d322a-c33e-4f00-94f1-01c9dd7d164e.png">
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/45170095/228257773-f47efe35-ddcb-440c-9a33-c3542c2c8cd2.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/45170095/228257773-f47efe35-ddcb-440c-9a33-c3542c2c8cd2.png">
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/45170095/228257845-3ba72c91-5f3b-41e1-b168-243ac2826027.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/45170095/228257845-3ba72c91-5f3b-41e1-b168-243ac2826027.png">
 
