@@ -10,8 +10,8 @@
 
 🗺 Vind je weg door deze applicatie:
 
-* [🖥 Code](https://github.com/boudewijnbout/lets-jam-webapplicatie)
-* [⚠️ Issues](https://github.com/boudewijnbout/lets-jam-webapplicatie/issues)
+* [🖥 Code](https://github.com/boudewijnbout/we-love-web)
+* [⚠️ Issues](https://github.com/boudewijnbout/we-love-web/issues)
 
 
 
