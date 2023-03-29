@@ -6,7 +6,9 @@ De keyboard test heb ik uitgevoerd op mijn applicatie door met mijn `Tab` toets 
 
 ## 🙋 User test
 
-To do
+Voor het testen met echte mensen heb in mijn nabije omgeving een aantal van mijn familieleden gevraagd om mijn applicatie te testen op een aantal verschillende cases, bijvoorbeeld: probeer een blog te lezen en probeer een blog te vinden op de overzichtspagina.
+
+Uit deze test bleek dat mijn familieleden de desktop versie ietwat druk vonden, maar wel bruikbaar. Dit kwam naar hun mening ook door de gebruikte foto's, omdat deze veel verschillende felle kleuren hadden. De detailpagina kreeg ook positieve reacties, alleen de animaties die ik had toegevoegd werden door sommige familie gezien als een bug, omdat de animatie een beetje leek op een lay-out shift (in mijn woorden vertaald). Verder was de detailpagina duidelijk.
 
 ## 🗼 Lighthouse
 
